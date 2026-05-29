@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>New Joyland Preparatory School</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --red: #c0161e;
+      --darkred: #8b0e14;
+      --black: #111;
+      --white: #fff;
+      --offwhite: #f9f5f0;
+      --gold: #d4a017;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--offwhite);
+      color: var(--black);
+      overflow-x: hidden;
+    }
+
+    .hero {
+      background: var(--black);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 60% 40%, rgba(192,22,30,0.35) 0%, transparent 70%),
+                  radial-gradient(ellipse at 20% 80%, rgba(212,160,23,0.15) 0%, transparent 60%);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      padding: 6px 20px;
+      border-radius: 2px;
+      margin-bottom: 28px;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.8rem, 8vw, 6rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.05;
+      position: relative;
+    }
+
+    .hero h1 span { color: var(--red); }
+
+    .hero .motto {
+      margin-top: 22px;
+      font-size: 1rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+      position: relative;
+    }
+
+    .hero .motto strong { color: var(--gold); }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 50px;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: relative;
+    }
+
+    .stat { text-align: center; }
+
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    .stat-label {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      margin-top: 6px;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-tag {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--red);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      margin-bottom: 20px;
+    }
+
+    .divider {
+      width: 50px;
+      height: 4px;
+      background: var(--red);
+      margin-bottom: 30px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-text p {
+      font-size: 1.05rem;
+      line-height: 1.9;
+      color: #444;
+      margin-bottom: 18px;
+    }
+
+    .sports-section { padding: 90px 20px; }
+
+    .sports-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .sports-text p {
+      font-size: 1.05rem;
+      line-height: 1.9;
+      color: #444;
+    }
+
+    .achievement {
+      display: flex;
+      gap: 14px;
+      background: white;
+      padding: 18px 20px;
+      border-radius: 6px;
+      border-left: 4px solid var(--red);
+      margin-top: 15px;
+    }
+
+    .admission-bg {
+      background: var(--red);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .admission-bg h2 {
+      color: white;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: white;
+      color: var(--red);
+      padding: 16px 40px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #0a0a0a;
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    @media (max-width: 700px) {
+      .about-grid, .sports-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="hero-badge">Est. New Joyland Preparatory School</div>
+  <h1>Where <span>Excellence</span><br>Meets Purpose</h1>
+  <p class="motto">School Motto — <strong>"In God We Trust"</strong></p>
+
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">PP1</div><div class="stat-label">Starting Class</div></div>
+    <div class="stat"><div class="stat-num">G.9</div><div class="stat-label">Highest Grade</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Committed</div></div>
+    <div class="stat"><div class="stat-num">🏆</div><div class="stat-label">Sports Champions</div></div>
+  </div>
+</div>
+
+<section>
+  <div class="about-grid">
+    <div class="about-text">
+      <p class="section-tag">About Us</p>
+      <h2 class="section-title">A School Built on Faith, Discipline & Excellence</h2>
+      <div class="divider"></div>
+
+      <p>New Joyland Preparatory School is a distinguished institution offering quality education from Pre-Primary 1 all the way through Grade 9.</p>
+      <p>We nurture every child spiritually, academically, and socially.</p>
+      <p>Our learners are known for discipline and excellence.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sports-section">
+  <p class="section-tag">Sports Teams</p>
+  <h2 class="section-title">Boys & Girls Football Teams</h2>
+  <div class="divider"></div>
+
+  <div class="sports-grid">
+    <div style="text-align:center;">
+      <img src="boys.png" style="width:100%; border-radius:12px;">
+      <h3>Boys Team</h3>
+      <p>Strong, disciplined and competitive boys team.</p>
+    </div>
+
+    <div style="text-align:center;">
+      <img src="girls.png" style="width:100%; border-radius:12px;">
+      <h3>Girls Team</h3>
+      <p>Passionate, united and excellent girls team.</p>
+    </div>
+  </div>
+</section>
+
+<div class="admission-bg">
+  <h2>Enroll Your Child Today</h2>
+  <p>Admissions open PP1 to Grade 9.</p>
+  <a class="cta-btn" href="https://api.whatsapp.com/send?phone=254722772493">WhatsApp Director</a>
+</div>
+
+<footer>
+  <p><strong>New Joyland Preparatory School</strong></p>
+  <p>“In God We Trust”</p>
+</footer>
+
+</body>
+</html>
